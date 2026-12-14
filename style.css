@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #5942a6;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #777;
+}
+
+section {
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+section p {
+    margin-bottom: 20px;
+    color: #666;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    background: #6954c9;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #4936a2;
+}
+
+button:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+.hidden {
+    display: none;
+}
+
+.quiz-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.progress {
+    background: #eee;
+    height: 9px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    width: 0%;
+    height: 100%;
+    background: #6954c9;
+    transition: width 0.3s;
+}
+
+#options {
+    display: grid;
+    gap: 12px;
+}
+
+.option {
+    padding: 13px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.option:hover {
+    border-color: #6954c9;
+    background: #f5f2ff;
+}
+
+.option.selected {
+    border-color: #6954c9;
+    background: #eee9ff;
+}
+
+.option.correct {
+    border-color: #2a9d55;
+    background: #e3f8eb;
+}
+
+.option.wrong {
+    border-color: #dc4545;
+    background: #ffe7e7;
+}
+
+#result h2 {
+    color: #5942a6;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+}

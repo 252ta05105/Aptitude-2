@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aptitude Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🧠 Aptitude Quiz</h1>
+            <p>Learn • Practice • Improve</p>
+        </header>
+
+        <!-- Home Section -->
+        <section id="home">
+            <h2>Welcome to Aptitude Quiz!</h2>
+            <p>Test your knowledge and improve your skills.</p>
+
+            <label for="category">Choose a topic:</label>
+
+            <select id="category">
+                <option value="number">Number System</option>
+                <option value="reasoning">Logical Reasoning</option>
+                <option value="quantitative">Quantitative Aptitude</option>
+            </select>
+
+            <button onclick="startQuiz()">Start Quiz</button>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="hidden">
+
+            <div class="quiz-info">
+                <span id="question-count"></span>
+                <span id="score">Score: 0</span>
+            </div>
+
+            <div class="progress">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h2 id="question"></h2>
+
+            <div id="options"></div>
+
+            <button id="next-btn"
+                onclick="nextQuestion()" disabled>
+                Next Question
+            </button>
+
+        </section>
+
+        <!-- Result Section -->
+        <section id="result" class="hidden">
+
+            <h2>Quiz Completed! 🎉</h2>
+
+            <p id="final-score"></p>
+            <p id="message"></p>
+
+            <button onclick="restartQuiz()">
+                Try Again
+            </button>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
